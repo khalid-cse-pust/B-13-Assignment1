@@ -231,10 +231,11 @@ nav .menu a{
 }
 
 .solution-text .header p{
-    margin:20px auto;
     font-size: 16px;
     line-height: 20px;
     color: #627382;
+    margin-bottom: 10px;
+    margin-top: 10px;
 }
 
 .icon{

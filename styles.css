@@ -162,7 +162,7 @@ nav .menu a{
 
 .notes-info .note-card{
     padding: 30px;
-    border: 1px solid red;
+    /* border: 1px solid red; */
     padding: 24px;
     box-shadow: 0 6px 50px 0 #00000027;
     text-align: center;
@@ -188,4 +188,45 @@ nav .menu a{
     color: #627382;
     line-height: 20px;
     /* margin: 16px 24px; */
+}
+
+#solution{
+    max-width: 1600px;
+    padding: 120px;
+    border: 1px solid red;
+}
+
+.solution-container{
+    border: 1px solid red;
+    max-width: 1360px;
+    width: 85%;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.headp{
+    color: #469165;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.solution-text .header h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: #001931;
+}
+
+.solution-text .header p{
+    margin:20px auto;
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+icons{
+    margin-bottom: 20px;
+}
+.icon{
+    display: flex;
 }

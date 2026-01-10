@@ -55,9 +55,23 @@ nav .menu a{
     margin: 0 auto;
     padding: 120px 120px 180px;
     text-align: center;
-    /* border: 1px solid red; */
 }
-
+.banner-btn1 button{
+    background-color: white;
+    min-width: 229px;
+    height: 35px;
+    border-radius: 1000px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+.status-dot {
+  width: 16px;
+  height: 16px;
+  background-color: #7ED957;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(126, 217, 87, 0.3);
+}
 .banner-btn1 button{
     max-width: 229px;
     width: 100%;
@@ -80,7 +94,6 @@ nav .menu a{
     font-size: 72px;
     font-weight: bold;
     opacity: 0.9;
-    /* border: 1px solid red; */
 }
 
 .banner-texts .h1{
@@ -123,11 +136,9 @@ nav .menu a{
     max-width: 1360px;
     margin: 0 auto;
     text-align: center;
-    /* border: 1px solid red; */
 }
 
 .notes-container .section-heading{
-    /* border: 1px solid red; */
     max-width: 1360px;
     height: 116px;
    display: flex;
@@ -154,7 +165,6 @@ nav .menu a{
 
 .notes-info{
     margin-top: 44px;
-    /* border: 1px solid red; */
     max-width: 1360px;
     display: flex;
     gap: 24px;
@@ -162,7 +172,6 @@ nav .menu a{
 
 .notes-info .note-card{
     padding: 30px;
-    /* border: 1px solid red; */
     padding: 24px;
     box-shadow: 0 6px 50px 0 #00000027;
     text-align: center;
@@ -181,25 +190,23 @@ nav .menu a{
     font-weight: 600px;
     color: #001931;
     margin: 16px 24px;
+    text-align: center;
 }
 
 .note-card p{
     font-size: 16px;
     color: #627382;
     line-height: 20px;
-    /* margin: 16px 24px; */
 }
 
 #solution{
     max-width: 1600px;
     padding: 120px;
-    /* border: 1px solid red; */
 }
 
 .solution-container{
-    /* border: 1px solid red; */
     max-width: 1360px;
-    width: 85%;
+    height: 600px;
     display: flex;
     gap: 60px;
     align-items: center;
@@ -210,6 +217,11 @@ nav .menu a{
     color: #469165;
     font-size: 16px;
     font-weight: 400;
+}
+
+.header{
+    max-width: 700px;
+    height: 228px;
 }
 
 .solution-text .header h1{
@@ -224,20 +236,22 @@ nav .menu a{
     line-height: 20px;
     color: #627382;
 }
-icons{
-    margin-bottom: 20px;
-}
+
 .icon{
     display: flex;
+    margin-bottom: 20px;
+}
+.icon p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #001931;
 }
 
 #challenge{
     padding: 0 120px 120px 120px;
-    border: 1px solid red;
 }
 
 .challenge-container{
-    border: 1px solid red;
     max-width: 1360px;
     width: 85%;
     margin: 0 auto;
@@ -251,7 +265,6 @@ icons{
 .no1{
     max-width: 1280px;
     width: 80%;
-    /* margin: 120px 40px 0; */
     margin: 0 auto;
 }
 .no1 h2{
@@ -311,6 +324,7 @@ icons{
     border: 20px 20px;
     background-color: white;
     cursor: pointer;
+    border-radius: 50%;
 }
 
 .footer-container hr{
